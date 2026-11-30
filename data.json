@@ -925,6 +925,19 @@
       "date_decision": "2026-11-25",
       "decidedBy": "Nicolas",
       "treatment": "recover"
+    },
+    {
+      "id": 1796029527938,
+      "user": "Alexandre",
+      "lastname": "Morel",
+      "email": "alexandre.morel@ruedustore.fr",
+      "start": "2026-12-02",
+      "end": "2026-12-02",
+      "days": 1,
+      "type": "Congés Sans Solde",
+      "note": "",
+      "status": "En attente",
+      "date_demande": "2026-11-30"
     }
   ],
   "soldes": {
@@ -1036,6 +1049,15 @@
     }
   },
   "logs": [
+    {
+      "ts": 1796029527938,
+      "date": "2026-11-30",
+      "heure": "10:05",
+      "type": "demande",
+      "actor": "Alexandre Morel",
+      "label": "Nouvelle demande soumise",
+      "detail": "Congés Sans Solde · Du 02/12/2026 au 02/12/2026 (1 j)"
+    },
     {
       "ts": 1795627445100,
       "date": "2026-11-25",
@@ -2471,6 +2493,16 @@
     "Camille": 0
   },
   "notifications": [
+    {
+      "id": 1796029528334,
+      "ts": 1796029527938,
+      "to": [
+        "Nicolas"
+      ],
+      "kind": "demande",
+      "text": "📥 <strong>Alexandre Morel</strong> a déposé une demande : Congés Sans Solde · Du 02/12/2026 au 02/12/2026 (1 j)",
+      "reqId": 1796029527938
+    },
     {
       "id": 1795627445188,
       "ts": 1795627445100,
