@@ -941,15 +941,15 @@
     }
   ],
   "soldes": {
-    "Adam": 28.4,
-    "Alexandre": 11.4,
-    "Axel": 3.16,
-    "Baptiste": 10.4,
-    "Camille": 7.08,
-    "Cindy": 10.4,
-    "Clarisse": 10.4,
-    "Karine": 10.4,
-    "Nicolas": 18.16
+    "Adam": 30.48,
+    "Alexandre": 13.48,
+    "Axel": 5.24,
+    "Baptiste": 12.48,
+    "Camille": 9.16,
+    "Cindy": 12.48,
+    "Clarisse": 12.48,
+    "Karine": 12.48,
+    "Nicolas": 20.24
   },
   "employees": [
     {
@@ -1043,12 +1043,21 @@
   "config": {
     "passHash": "ab5230c114a24e233e66f526a0de0dcd153b85a33780e4113d40e173c0520735",
     "rolesBootstrapped": true,
-    "lastAccrualMonth": "2026-11",
+    "lastAccrualMonth": "2026-12",
     "roleGrants": {
       "axel:dev": true
     }
   },
   "logs": [
+    {
+      "ts": 1796123021916,
+      "date": "2026-12-01",
+      "heure": "12:03",
+      "type": "solde",
+      "actor": "Système",
+      "label": "Accrual mensuel congés (N)",
+      "detail": "+2.08 j pour 9 salarié(s) — 1 mois appliqué(s), à jour au 2026-12"
+    },
     {
       "ts": 1796029527938,
       "date": "2026-11-30",
