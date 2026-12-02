@@ -50,13 +50,6 @@
       "versions": []
     },
     {
-      "id": 1764662400007,
-      "titre": "Devis valable pendant la promotion",
-      "categorie": "Mentions",
-      "contenu": "Le devis est valable uniquement pendant la période promotionnelle.",
-      "versions": []
-    },
-    {
       "id": 1764662400008,
       "titre": "Devis valable du … au …",
       "categorie": "Mentions",
@@ -73,6 +66,15 @@
   ],
   "corbeille": [
     {
+      "id": 1764662400007,
+      "titre": "Devis valable pendant la promotion",
+      "categorie": "Mentions",
+      "contenu": "Le devis est valable uniquement pendant la période promotionnelle.",
+      "versions": [],
+      "deletedDate": "2026-12-02",
+      "deletedHeure": "17:52"
+    },
+    {
       "id": 1764662400010,
       "titre": "Signature – contact par mail et téléphone",
       "categorie": "Signature",
@@ -83,6 +85,14 @@
     }
   ],
   "logs": [
+    {
+      "ts": 1796230360025,
+      "date": "2026-12-02",
+      "heure": "17:52",
+      "action": "deleted",
+      "titre": "Devis valable pendant la promotion",
+      "categorie": "Mentions"
+    },
     {
       "ts": 1796230342054,
       "date": "2026-12-02",
