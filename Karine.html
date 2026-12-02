@@ -5,7 +5,7 @@
     <meta name="robots" content="noindex, nofollow">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Karine | Messages types</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
     <style>
         :root {
             --bleu: #25737d;
@@ -235,13 +235,101 @@
             .msg-excerpt { display: none; }
             .btn-quick-copy span.label { display: none; }
         }
+
+        /* ============================================================
+           THÈME GIRLY — habillage visuel uniquement (aucune logique)
+           ============================================================ */
+        :root {
+            --bleu: #d63384;          /* rose framboise (boutons principaux) */
+            --orange: #ec6fa8;        /* rose bonbon (accents) */
+            --text: #4a2c3d;
+            --muted: #b08a9e;
+            --border: #f6dce8;
+            --bg: #fff5f9;
+            --success: #3cb48a;
+            --danger: #e0457b;
+            --lilas: #b98ae0;
+        }
+        body {
+            color: var(--text);
+            background:
+                radial-gradient(circle at 10% 0%, rgba(236, 111, 168, 0.18), transparent 40%),
+                radial-gradient(circle at 95% 15%, rgba(185, 138, 224, 0.18), transparent 40%),
+                radial-gradient(circle at 50% 100%, rgba(255, 196, 214, 0.35), transparent 50%),
+                var(--bg);
+            background-attachment: fixed;
+        }
+        .app-header { border-bottom: 2px dashed #f3c1d7; }
+        .logo-text { color: var(--text); text-transform: none; letter-spacing: .3px; font-size: 1rem; font-weight: 500; display: flex; align-items: baseline; gap: 8px; }
+        .logo-text .logo-name { font-family: 'Dancing Script', cursive; font-size: 2.3rem; font-weight: 700; color: var(--bleu);
+            background: linear-gradient(135deg, #d63384, #b98ae0); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; line-height: 1; }
+        .logo-text > span:not(.logo-name) { color: var(--orange); }
+        .header-ver { color: var(--muted); }
+        .header-ver::after { content: " ✿"; color: var(--orange); }
+
+        .search-section { border: 1px solid #f8d3e3; border-radius: 22px; box-shadow: 0 10px 30px rgba(214, 51, 132, 0.08); }
+        .search-input-wrap input, .cat-select { border-color: #f6d0e1; background-color: #fffafc; border-radius: 999px; }
+        .search-input-wrap input:focus, .cat-select:focus { border-color: var(--orange); box-shadow: 0 0 0 4px rgba(236, 111, 168, 0.15); }
+
+        .msg-card { border: 1px solid #f8d9e7; border-radius: 18px; box-shadow: 0 3px 12px rgba(214, 51, 132, 0.06); }
+        .msg-card:hover { box-shadow: 0 8px 22px rgba(214, 51, 132, 0.14); transform: translateY(-1px); }
+        .msg-card { transition: box-shadow .2s, transform .2s; }
+        .msg-card.open { border-color: #f3b3cf; }
+        .msg-card-body { border-top-color: #fbe3ee; }
+        .msg-text { background: #fff8fb; border-color: #fbe0ec; border-radius: 14px; }
+        .cat-badge { border-radius: 999px; }
+
+        .btn { border-radius: 999px; }
+        .btn-primary, .btn-copy { background: linear-gradient(135deg, #ec6fa8, #d63384); box-shadow: 0 4px 12px rgba(214, 51, 132, 0.25); }
+        .btn-primary:hover, .btn-copy:hover { background: linear-gradient(135deg, #e05d98, #c22b76); }
+        .btn-orange { background: linear-gradient(135deg, #b98ae0, #ec6fa8); box-shadow: 0 4px 12px rgba(185, 138, 224, 0.3); }
+        .btn-ghost { border-color: #f6d0e1; color: #9b6b84; background: #fff; }
+        .btn-ghost:hover { border-color: var(--orange); color: var(--bleu); }
+        .btn-quick-copy { background: #fff0f6; border-color: #f7bfd7; color: var(--bleu); border-radius: 999px; }
+        .btn-quick-copy:hover { background: var(--bleu); border-color: var(--bleu); color: #fff; }
+        .btn-versions { border-radius: 999px; }
+
+        .modal { border-radius: 24px; }
+        .modal-overlay { background: rgba(120, 40, 90, 0.3); backdrop-filter: blur(4px); }
+        .modal-header { background: linear-gradient(135deg, #fff0f6, #f7efff); border-bottom-color: #fbe0ec; }
+        .modal-header h3 { color: var(--bleu); }
+        .modal-footer { border-top-color: #fbe0ec; }
+        .form-group input, .form-group select { border-bottom-color: #f3c6da; }
+        .form-group textarea { border-color: #f3c6da; border-radius: 14px; }
+        .form-group input:focus, .form-group select:focus { border-bottom-color: var(--bleu); }
+        .form-group textarea:focus { border-color: var(--bleu); }
+
+        .toast { background: linear-gradient(135deg, #d63384, #b98ae0); border-radius: 999px; box-shadow: 0 8px 20px rgba(214, 51, 132, .3); }
+        .ver-entry, .trash-entry { border-color: #f8d9e7; border-radius: 14px; }
+        .ver-header, .trash-head { background: #fff5f9; }
+        .ver-date { color: var(--bleu); }
+        .trash-count { background: var(--bleu); }
+        .empty-state .ei { filter: hue-rotate(290deg); }
+
+        /* Catégories en pastel */
+        .cat-devis      { background: #ffe4ef; color: #c2185b; }
+        .cat-infos      { background: #f1e6ff; color: #7b3fbf; }
+        .cat-relance    { background: #ffeede; color: #d9622b; }
+        .cat-livraison  { background: #e0f7f1; color: #23876a; }
+        .cat-mentions   { background: #fde8ff; color: #a0329e; }
+        .cat-signature  { background: #ffe9e9; color: #c94055; }
+        .cat-general    { background: #f6eef2; color: #8a6a7b; }
+
+        /* Petits cœurs flottants (décor, n'interceptent pas les clics) */
+        body::before, body::after { content: "♡"; position: fixed; pointer-events: none; z-index: -1; color: #f7b8d2; opacity: .5; }
+        body::before { font-size: 120px; top: 70px; left: -30px; transform: rotate(-18deg); }
+        body::after { font-size: 90px; bottom: 30px; right: -10px; transform: rotate(14deg); color: #d9c0f1; }
+        @media (max-width: 600px) {
+            .logo-text .logo-name { font-size: 1.9rem; }
+            body::before, body::after { display: none; }
+        }
     </style>
 </head>
 <body>
 <div class="container">
 
     <div class="app-header">
-        <div class="logo-text">Karine <span>|</span> Messages types</div>
+        <div class="logo-text"><span class="logo-name">Karine</span> <span>♡</span> Messages types</div>
         <div class="header-ver">V1.0 — Modèles de mails</div>
     </div>
 
