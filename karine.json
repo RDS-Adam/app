@@ -69,15 +69,27 @@
       "categorie": "Mentions",
       "contenu": "Soltis B-92 coloris à définir (dominante extérieur Couleur / côté vitre gris opaque)",
       "versions": []
-    },
+    }
+  ],
+  "corbeille": [
     {
       "id": 1764662400010,
       "titre": "Signature – contact par mail et téléphone",
       "categorie": "Signature",
       "contenu": "Je reste bien entendu à votre disposition par mail (contact@ruedustore.fr à l'attention de Karine) ou par téléphone au 02 42 07 06 15.",
-      "versions": []
+      "versions": [],
+      "deletedDate": "2026-12-02",
+      "deletedHeure": "17:52"
     }
   ],
-  "corbeille": [],
-  "logs": []
+  "logs": [
+    {
+      "ts": 1796230342054,
+      "date": "2026-12-02",
+      "heure": "17:52",
+      "action": "deleted",
+      "titre": "Signature – contact par mail et téléphone",
+      "categorie": "Signature"
+    }
+  ]
 }
