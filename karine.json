@@ -1,0 +1,83 @@
+{
+  "messages": [
+    {
+      "id": 1764662400000,
+      "titre": "Devis store plissé Velum (après appel)",
+      "categorie": "Devis",
+      "contenu": "Bonjour,\n\nSuite à notre échange téléphonique, voici le devis demandé selon les informations que vous avez transmises.\n\nJe vous rappelle que les dimensions indiquées sur le devis sont celles du store fini mécanisme compris, la toile sera plus petite.\n\nNos produits étant fabriqués sur mesure, ils ne seront ni repris ni échangés.\n\nJe vous joins la documentation technique afin de bien vérifier votre projet.\nfiche_produit_store_plisse_velum_102026_compressed.pdf\nNDP_store_plisse_velum.pdf.pdf\n\nAfin que je vous aide au mieux vous pouvez me retourner des photos.\n\nSi vous le souhaitez, je peux vous envoyer gratuitement des échantillons de tissus.\n\nJe reste bien entendu à votre disposition par mail ou par téléphone au 02 42 07 06 15.\nCordialement,\nKarine PAILLARD",
+      "versions": []
+    },
+    {
+      "id": 1764662400001,
+      "titre": "Devis après passage en magasin (pré-visite poseur + TVA 10 %)",
+      "categorie": "Devis",
+      "contenu": "Bonjour,\n\nSuite à votre passage dans nos locaux, voici le devis demandé selon les informations que vous avez transmises.\n\nLa signature du devis déclenchera la visite du poseur qui vérifiera l'accessibilité et la faisabilité de l'installation. Après cette pré-visite, je vous enverrai le devis définitif qui sera identique au devis joint, à moins que le poseur ne décèle un problème quelconque qui vous sera signalé.\n\nJe vous joins les fiches techniques afin de bien vérifier votre projet.\n\nfiche_produit_moustiquaire_enroulable_easy_clic.pdf\n\nJe vous joins l'attestation de TVA 10 % afin de vérifier que vous pouvez en bénéficier.\n\nJe reste bien entendu à votre disposition par mail ou par téléphone au 02 42 07 06 15.\nCordialement,\nKarine PAILLARD",
+      "versions": []
+    },
+    {
+      "id": 1764662400002,
+      "titre": "Demande d'informations (après appel)",
+      "categorie": "Infos client",
+      "contenu": "Bonjour,\n\nSuite à notre échange téléphonique, comme convenu, afin que je vous aide au mieux, merci de me retourner les informations ci-dessous :\n\n- Le modèle de store/volet\n- Vos dimensions\n- Votre besoin (faire le noir, baisser la chaleur, réduire la luminosité, ne pas être vu…)\n- La commande (manuelle, moteur)\n- Et idéalement une photo de l'endroit où il sera installé ;-)\n\nEn attente de votre retour,\nJe reste bien entendu à votre disposition par mail ou par téléphone au 02 42 07 06 15.\nCordialement,\nKarine PAILLARD",
+      "versions": []
+    },
+    {
+      "id": 1764662400003,
+      "titre": "Relance promotion",
+      "categorie": "Relance",
+      "contenu": "Bonjour,\n\nJe ne sais pas si votre projet est toujours d'actualité mais je me permets de revenir vers vous pour vous avertir que nous sommes en promotion du 15 mai au 10 juin inclus.\n\nLe devis est valable uniquement pendant la période promotionnelle.\n\nJe reste bien entendu à votre disposition par mail ou par téléphone au 02 42 07 06 15.\nCordialement,\nKarine PAILLARD",
+      "versions": []
+    },
+    {
+      "id": 1764662400004,
+      "titre": "Modalités de validation du devis",
+      "categorie": "Devis",
+      "contenu": "Pour valider le devis, vous pouvez :\n\n- me retourner le devis signé accompagné d'un virement bancaire (RIB indiqué en bas du devis),\n- ou me demander un lien sécurisé afin de régler par carte bancaire,\n- ou encore valider directement le devis depuis votre espace personnel, où vous retrouverez l'ensemble des devis envoyés.",
+      "versions": []
+    },
+    {
+      "id": 1764662400005,
+      "titre": "Informations de livraison Geodis",
+      "categorie": "Livraison",
+      "contenu": "Bonjour,\n\nSuite à notre échange téléphonique de ce jour, voici les informations concernant votre livraison :\nJe vous invite à les contacter directement pour fixer un rendez-vous de livraison à votre convenance.\n\nVoici leurs coordonnées :\n\nGeodis\n📞 08.92.05.28.28\n📦 Référence d'expédition : 789200182\n\nNuméros alternatifs non surtaxés de GEODIS :\n- 01 56 76 26 00\n- 09 77 42 24 32\n\nN'hésitez pas à me tenir informé une fois le contact établi ou si vous rencontrez la moindre difficulté.\n\nBien cordialement,\nKarine PAILLARD",
+      "versions": []
+    },
+    {
+      "id": 1764662400006,
+      "titre": "Dimensions store fini (largeur / hauteur / bandes)",
+      "categorie": "Mentions",
+      "contenu": "Les dimensions indiquées sur le devis sont celles du store fini mécanisme compris.\n\nLargeur totale du store = longueur du rail.\nHauteur totale du store, du haut du rail jusqu'en bas des bandes.\nPensez à laisser 3 cm entre le sol et le bas des bandes.\n\nNos produits étant fabriqués sur mesure, ils ne seront ni repris ni échangés.",
+      "versions": []
+    },
+    {
+      "id": 1764662400007,
+      "titre": "Devis valable pendant la promotion",
+      "categorie": "Mentions",
+      "contenu": "Le devis est valable uniquement pendant la période promotionnelle.",
+      "versions": []
+    },
+    {
+      "id": 1764662400008,
+      "titre": "Devis valable du … au …",
+      "categorie": "Mentions",
+      "contenu": "DEVIS VALABLE DU 03/10/2024 AU 28/10/2024",
+      "versions": []
+    },
+    {
+      "id": 1764662400009,
+      "titre": "Toile Soltis B-92",
+      "categorie": "Mentions",
+      "contenu": "Soltis B-92 coloris à définir (dominante extérieur Couleur / côté vitre gris opaque)",
+      "versions": []
+    },
+    {
+      "id": 1764662400010,
+      "titre": "Signature – contact par mail et téléphone",
+      "categorie": "Signature",
+      "contenu": "Je reste bien entendu à votre disposition par mail (contact@ruedustore.fr à l'attention de Karine) ou par téléphone au 02 42 07 06 15.",
+      "versions": []
+    }
+  ],
+  "corbeille": [],
+  "logs": []
+}
