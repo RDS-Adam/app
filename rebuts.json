@@ -158,7 +158,7 @@
     },
     {
       "id": "imq01d3163",
-      "statut": "disponible",
+      "statut": "vendu",
       "interesses": [
         {
           "ini": "AS",
@@ -185,8 +185,11 @@
       "ref": "Conf. Franciaflex DJ5403 (2017) — EXPO RDS / BANNE ALLURE",
       "lieu": "",
       "notes": "Produit d'exposition. Store banne Allure sans lambrequin, moteur radio WellCom avec émetteur, manœuvre à gauche, moteur avec câble de 5 m (réf. 108351).",
-      "updatedAt": 1794315682124,
-      "bareme": 30
+      "updatedAt": 1796223611520,
+      "bareme": 30,
+      "reservePour": "",
+      "venduA": "AS",
+      "venduLe": 1796223611520
     },
     {
       "id": "imq02d3163",
@@ -294,6 +297,11 @@
     }
   ],
   "logs": [
+    {
+      "ts": 1796223611520,
+      "by": "",
+      "msg": "Statut « Vendu » (AS)"
+    },
     {
       "ts": 1794316246593,
       "by": "AS",
