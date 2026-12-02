@@ -44,10 +44,18 @@
     },
     {
       "id": 1764662400006,
-      "titre": "Dimensions store fini (largeur / hauteur / bandes)",
+      "titre": "Dimensions store fini CALIFORNIEN",
       "categorie": "Mentions",
       "contenu": "Les dimensions indiquées sur le devis sont celles du store fini mécanisme compris.\n\nLargeur totale du store = longueur du rail.\nHauteur totale du store, du haut du rail jusqu'en bas des bandes.\nPensez à laisser 3 cm entre le sol et le bas des bandes.\n\nNos produits étant fabriqués sur mesure, ils ne seront ni repris ni échangés.",
-      "versions": []
+      "versions": [
+        {
+          "date": "2026-12-02",
+          "heure": "17:53",
+          "titre": "Dimensions store fini (largeur / hauteur / bandes)",
+          "categorie": "Mentions",
+          "contenu": "Les dimensions indiquées sur le devis sont celles du store fini mécanisme compris.\n\nLargeur totale du store = longueur du rail.\nHauteur totale du store, du haut du rail jusqu'en bas des bandes.\nPensez à laisser 3 cm entre le sol et le bas des bandes.\n\nNos produits étant fabriqués sur mesure, ils ne seront ni repris ni échangés."
+        }
+      ]
     },
     {
       "id": 1764662400008,
@@ -85,6 +93,14 @@
     }
   ],
   "logs": [
+    {
+      "ts": 1796230386532,
+      "date": "2026-12-02",
+      "heure": "17:53",
+      "action": "edited",
+      "titre": "Dimensions store fini CALIFORNIEN",
+      "categorie": "Mentions"
+    },
     {
       "ts": 1796230360025,
       "date": "2026-12-02",
