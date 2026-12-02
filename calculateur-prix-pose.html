@@ -172,10 +172,191 @@
             .calc-number { padding: 0; }
             .details-row { display: table-row !important; }
         }
+
+        /* ============================================================
+           THÈME NOËL — habillage visuel uniquement (aucune logique)
+           Pour revenir au thème d'origine : supprimer ce bloc,
+           le <link> Google Fonts et les blocs .xmas-* du <body>.
+           ============================================================ */
+        :root {
+            --primary: #14532d;      /* vert sapin */
+            --accent: #d4a017;       /* or */
+            --success: #15803d;      /* vert houx */
+            --danger: #b91c1c;       /* rouge Noël */
+            --bg: #f7f3ea;           /* crème */
+            --xmas-red: #b91c1c;
+            --xmas-red-dark: #7f1d1d;
+            --xmas-green: #14532d;
+            --xmas-green-dark: #0b3320;
+            --xmas-gold: #d4a017;
+            --xmas-cream: #fffdf8;
+            --xmas-line: #e9e1cf;
+            --xmas-radius: 14px;
+            --xmas-shadow: 0 10px 30px rgba(11, 51, 32, 0.12);
+        }
+        body {
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+            color: #1f2a24;
+            background:
+                radial-gradient(circle at 15% 10%, rgba(185, 28, 28, 0.08), transparent 40%),
+                radial-gradient(circle at 85% 0%, rgba(20, 83, 45, 0.10), transparent 45%),
+                linear-gradient(180deg, #0b3320 0, #14532d 220px, var(--bg) 220px);
+            background-attachment: fixed;
+            min-height: 100vh;
+        }
+        .container {
+            background: var(--xmas-cream);
+            border-radius: 20px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+            border-top: 6px solid var(--xmas-red);
+            z-index: 1;
+            overflow: visible;
+        }
+        /* Guirlande au-dessus du conteneur */
+        .xmas-garland { position: absolute; top: -14px; left: 24px; right: 24px; height: 22px; display: flex; justify-content: space-between; pointer-events: none; }
+        .xmas-garland i { width: 12px; height: 16px; border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; background: var(--xmas-gold); box-shadow: 0 0 10px currentColor; color: var(--xmas-gold); animation: xmas-blink 2.4s ease-in-out infinite; }
+        .xmas-garland i:nth-child(4n+1) { background: #ef4444; color: #ef4444; animation-delay: 0s; }
+        .xmas-garland i:nth-child(4n+2) { background: #22c55e; color: #22c55e; animation-delay: .6s; }
+        .xmas-garland i:nth-child(4n+3) { background: #facc15; color: #facc15; animation-delay: 1.2s; }
+        .xmas-garland i:nth-child(4n)   { background: #60a5fa; color: #60a5fa; animation-delay: 1.8s; }
+        @keyframes xmas-blink { 0%, 100% { opacity: 1; } 50% { opacity: .35; box-shadow: none; } }
+
+        /* En-tête */
+        .header { border-bottom: none; padding: 10px 0 18px; margin-bottom: 22px; }
+        .header::after { content: ""; display: block; height: 4px; margin: 14px auto 0; width: 100%; border-radius: 4px;
+            background: repeating-linear-gradient(-45deg, var(--xmas-red) 0 12px, #fff 12px 24px); opacity: .9; }
+        .header h1 { font-family: 'Mountains of Christmas', 'Inter', system-ui, sans-serif; font-size: 2.6rem; font-weight: 700; color: var(--xmas-red); margin: 0; letter-spacing: .5px; line-height: 1.1; }
+        .header h1::before { content: "🎄 "; }
+        .header h1::after { content: " 🎁"; }
+        .header p { color: var(--xmas-green); font-weight: 600; letter-spacing: .3px; }
+        .header p::after { content: " · Joyeuses fêtes ✨"; color: var(--xmas-gold); }
+
+        /* Cartes / zones */
+        .save-load-area, .display-toggles, .global-margin-box {
+            background: #fff !important; border: 1px solid var(--xmas-line) !important; border-left: 4px solid var(--xmas-green) !important;
+            border-radius: var(--xmas-radius) !important; box-shadow: 0 2px 8px rgba(11, 51, 32, 0.05);
+        }
+        .global-margin-box h4 { border-bottom-color: var(--xmas-line) !important; }
+        .config-area { background: linear-gradient(135deg, #f0f7f1, #fff); border: 1px solid #cfe3d4; border-left: 4px solid var(--xmas-red); border-radius: var(--xmas-radius); }
+        .selection-box { border: 1px solid var(--xmas-line); border-radius: 18px; background: #fff; box-shadow: var(--xmas-shadow); position: relative; }
+        .selection-box::before { content: "❄"; position: absolute; top: -14px; right: 18px; font-size: 1.4rem; color: #93c5fd; background: var(--xmas-cream); padding: 0 6px; border-radius: 50%; }
+        .opt-group { border-radius: 12px; border-width: 1px; }
+        .opt-yellow { background: #fffbeb; border-color: #f2d27a; }
+        .opt-blue   { background: #eff6ff; border-color: #bfdbfe; }
+        .opt-green  { background: #f0fdf4; border-color: #bbf7d0; }
+        .opt-orange { background: #fef2f2; border-color: #fecaca; }
+        h4 { color: var(--xmas-green-dark); letter-spacing: .4px; }
+
+        /* Champs */
+        select, input { border: 1px solid #d6cfbf; border-radius: 10px; background-color: #fff; transition: border-color .15s, box-shadow .15s; }
+        select:focus, input:focus { outline: none; border-color: var(--xmas-green); box-shadow: 0 0 0 3px rgba(20, 83, 45, 0.15); }
+        input[type="checkbox"] { accent-color: var(--xmas-red); }
+        label { color: #2b3a31; }
+
+        /* Boutons */
+        button { transition: transform .12s ease, box-shadow .15s ease, filter .15s ease; }
+        .btn-sl, .btn-add, .btn-add-frais, .btn-print, .btn-reset, .btn-close, .btn-admin-save, .btn-admin-reset,
+        .btn-add-cat, .btn-cat-del, .btn-add-line, .calc-btn { border-radius: 10px; }
+        .btn-sl:hover, .btn-add:hover, .btn-add-frais:hover, .btn-print:hover, .btn-reset:hover, .btn-close:hover,
+        .btn-admin-save:hover, .btn-add-cat:hover, .btn-add-line:hover, .calc-btn:hover { transform: translateY(-1px); filter: brightness(1.08); box-shadow: 0 6px 14px rgba(0,0,0,.15); }
+        .btn-save { background: var(--xmas-green); }
+        .btn-load { background: #1d4ed8; }
+        .btn-export { background: #6d28d9; }
+        .btn-import { background: #b45309; }
+        .btn-add {
+            background: linear-gradient(135deg, var(--xmas-red), var(--xmas-red-dark));
+            letter-spacing: 1px; box-shadow: 0 8px 18px rgba(185, 28, 28, 0.3); border-radius: 12px;
+        }
+        .btn-add::before { content: "🎁 "; }
+        .btn-add-frais { background: var(--xmas-green); }
+        .btn-print { background: linear-gradient(135deg, #16a34a, var(--xmas-green)); box-shadow: 0 6px 14px rgba(20, 83, 45, .25); }
+        .btn-reset { background: #fff; color: var(--xmas-red); border: 2px solid var(--xmas-red); }
+        .btn-reset:hover { background: var(--xmas-red); color: #fff; }
+        .btn-details { border-radius: 8px; background: #f5efe2; border-color: #e2d6bb; }
+        .vit-add { border-radius: 10px; }
+
+        /* Tableau */
+        .table-responsive { border-radius: var(--xmas-radius); }
+        table { border-radius: var(--xmas-radius); overflow: hidden; box-shadow: 0 2px 10px rgba(11, 51, 32, 0.06); }
+        th { background: linear-gradient(180deg, var(--xmas-green), var(--xmas-green-dark)); letter-spacing: .3px; font-weight: 600; }
+        th:first-child::before { content: "✦ "; color: var(--xmas-gold); }
+        #cart-body > tr:not(.details-row):hover td { background: #fbf6ea; }
+        .row-frais-fixes { background: #fdf8ee; }
+        .delete-btn { border-radius: 8px; }
+        .delete-btn:hover { background: var(--xmas-red); color: #fff; }
+
+        /* Totaux */
+        .stat { border-radius: 16px; position: relative; overflow: hidden; box-shadow: 0 8px 20px rgba(0,0,0,.12); }
+        .stat::after { content: "❄"; position: absolute; right: 10px; top: 4px; font-size: 2.4rem; opacity: .15; }
+        .stat-a { background: linear-gradient(135deg, #475569, #334155); }
+        .stat-v { background: linear-gradient(135deg, var(--xmas-red), var(--xmas-red-dark)); }
+        .stat-m { background: linear-gradient(135deg, #16a34a, var(--xmas-green-dark)); }
+        .stat span { font-size: 24px; }
+
+        /* Détail calcul */
+        .detail-sub { background: #f0f7f1 !important; }
+        .detail-sub td { border-top-color: #a7d3b3 !important; }
+        .detail-final td { border-color: var(--xmas-green-dark) !important; }
+
+        /* Calculatrice & admin */
+        .calculator-panel { border: 2px solid var(--xmas-green); border-radius: 16px; box-shadow: 0 16px 40px rgba(0,0,0,.25); }
+        .modal-content { border-radius: 18px; border-top: 6px solid var(--xmas-red); }
+        .modal-overlay { background: rgba(11, 51, 32, 0.75); backdrop-filter: blur(3px); }
+        .accordion-btn { border-radius: 12px; }
+        .accordion-btn.active { background: linear-gradient(135deg, var(--xmas-green), var(--xmas-green-dark)); }
+        .admin-cat-name-box { background: #fef2f2; border-color: #fecaca; }
+        .admin-cat-name-box .admin-name-tag { color: var(--xmas-red); }
+        .admin-cat-name-box input { border-color: #fca5a5; }
+        .admin-card { border-radius: 12px; border-color: var(--xmas-line); }
+        .admin-search-wrap:focus-within { box-shadow: 0 0 0 3px rgba(20, 83, 45, 0.12); }
+
+        /* Neige (décor, ne capte aucun clic) */
+        .xmas-snow { position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
+        .xmas-snow span { position: absolute; top: -20px; color: #b9cfe0; opacity: .9; text-shadow: 0 0 4px rgba(255,255,255,.8); animation: xmas-fall linear infinite; user-select: none; }
+        .xmas-snow span:nth-child(1)  { left: 3%;  font-size: 14px; animation-duration: 11s; animation-delay: -2s; }
+        .xmas-snow span:nth-child(2)  { left: 11%; font-size: 10px; animation-duration: 14s; animation-delay: -7s; }
+        .xmas-snow span:nth-child(3)  { left: 19%; font-size: 18px; animation-duration: 12s; animation-delay: -4s; }
+        .xmas-snow span:nth-child(4)  { left: 27%; font-size: 12px; animation-duration: 16s; animation-delay: -10s; }
+        .xmas-snow span:nth-child(5)  { left: 36%; font-size: 9px;  animation-duration: 13s; animation-delay: -1s; }
+        .xmas-snow span:nth-child(6)  { left: 45%; font-size: 15px; animation-duration: 15s; animation-delay: -8s; }
+        .xmas-snow span:nth-child(7)  { left: 54%; font-size: 11px; animation-duration: 12s; animation-delay: -5s; }
+        .xmas-snow span:nth-child(8)  { left: 63%; font-size: 17px; animation-duration: 17s; animation-delay: -12s; }
+        .xmas-snow span:nth-child(9)  { left: 71%; font-size: 10px; animation-duration: 11s; animation-delay: -3s; }
+        .xmas-snow span:nth-child(10) { left: 79%; font-size: 14px; animation-duration: 14s; animation-delay: -9s; }
+        .xmas-snow span:nth-child(11) { left: 87%; font-size: 12px; animation-duration: 13s; animation-delay: -6s; }
+        .xmas-snow span:nth-child(12) { left: 95%; font-size: 16px; animation-duration: 16s; animation-delay: -11s; }
+        @keyframes xmas-fall {
+            0%   { transform: translate3d(0, -20px, 0) rotate(0deg); }
+            50%  { transform: translate3d(25px, 50vh, 0) rotate(180deg); }
+            100% { transform: translate3d(-10px, 105vh, 0) rotate(360deg); }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .xmas-snow { display: none; }
+            .xmas-garland i { animation: none; }
+        }
+        @media (max-width: 768px) {
+            .header h1 { font-size: 1.9rem; }
+            .header p::after { content: ""; }
+            .xmas-garland { left: 12px; right: 12px; }
+            .xmas-garland i:nth-child(n+10) { display: none; }
+        }
+        @media print {
+            .xmas-snow, .xmas-garland { display: none !important; }
+            body { background: white !important; }
+            .container { border-top: none; }
+            .header::after, .header h1::before, .header h1::after, .header p::after, th:first-child::before, .stat::after { content: none !important; display: none !important; }
+            .header h1 { color: black; font-family: 'Inter', system-ui, sans-serif; font-size: 1.8rem; }
+            .btn-add::before { content: none; }
+        }
     </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Mountains+of+Christmas:wght@700&display=swap" rel="stylesheet">
 </head>
 <body>
+<div class="xmas-snow" aria-hidden="true"><span>❄</span><span>❅</span><span>❆</span><span>❄</span><span>❅</span><span>❆</span><span>❄</span><span>❅</span><span>❆</span><span>❄</span><span>❅</span><span>❆</span></div>
 <div class="container">
+    <div class="xmas-garland" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
     <div class="header">
         <h1>Calculateur Pose 2026</h1>
         <p style="margin: 5px 0 0 0;">Tarifs dynamiques applicables</p>
