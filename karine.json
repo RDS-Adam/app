@@ -2,10 +2,18 @@
   "messages": [
     {
       "id": 1764662400000,
-      "titre": "Devis store plissé Velum (après appel)",
+      "titre": "MAIL DEVIS",
       "categorie": "Devis",
       "contenu": "Bonjour,\n\nSuite à notre échange téléphonique, voici le devis demandé selon les informations que vous avez transmises.\n\nJe vous rappelle que les dimensions indiquées sur le devis sont celles du store fini mécanisme compris, la toile sera plus petite.\n\nNos produits étant fabriqués sur mesure, ils ne seront ni repris ni échangés.\n\nJe vous joins la documentation technique afin de bien vérifier votre projet.\nfiche_produit_store_plisse_velum_102026_compressed.pdf\nNDP_store_plisse_velum.pdf.pdf\n\nAfin que je vous aide au mieux vous pouvez me retourner des photos.\n\nSi vous le souhaitez, je peux vous envoyer gratuitement des échantillons de tissus.\n\nJe reste bien entendu à votre disposition par mail ou par téléphone au 02 42 07 06 15.\nCordialement,\nKarine PAILLARD",
-      "versions": []
+      "versions": [
+        {
+          "date": "2026-12-02",
+          "heure": "17:53",
+          "titre": "Devis store plissé Velum (après appel)",
+          "categorie": "Devis",
+          "contenu": "Bonjour,\n\nSuite à notre échange téléphonique, voici le devis demandé selon les informations que vous avez transmises.\n\nJe vous rappelle que les dimensions indiquées sur le devis sont celles du store fini mécanisme compris, la toile sera plus petite.\n\nNos produits étant fabriqués sur mesure, ils ne seront ni repris ni échangés.\n\nJe vous joins la documentation technique afin de bien vérifier votre projet.\nfiche_produit_store_plisse_velum_102026_compressed.pdf\nNDP_store_plisse_velum.pdf.pdf\n\nAfin que je vous aide au mieux vous pouvez me retourner des photos.\n\nSi vous le souhaitez, je peux vous envoyer gratuitement des échantillons de tissus.\n\nJe reste bien entendu à votre disposition par mail ou par téléphone au 02 42 07 06 15.\nCordialement,\nKarine PAILLARD"
+        }
+      ]
     },
     {
       "id": 1764662400001,
@@ -93,6 +101,14 @@
     }
   ],
   "logs": [
+    {
+      "ts": 1796230425533,
+      "date": "2026-12-02",
+      "heure": "17:53",
+      "action": "edited",
+      "titre": "MAIL DEVIS",
+      "categorie": "Devis"
+    },
     {
       "ts": 1796230386532,
       "date": "2026-12-02",
