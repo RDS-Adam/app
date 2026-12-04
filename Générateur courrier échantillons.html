@@ -250,7 +250,8 @@
     color:#1a1a1a;
   }
   .address-block{
-    text-align:right;
+    /* Aligné à gauche pour rester dans la fenêtre d'enveloppe (DL/C5-6, fenêtre à droite) */
+    text-align:left;
   }
   .address-block .u{text-decoration:underline;}
   .address-placeholder{text-decoration:underline;}
@@ -693,7 +694,9 @@ const BLOCK_LABELS = {
 // (14mm en haut, 15mm sur les côtés) est directement intégrée à ces valeurs.
 const LAYOUT_DEFAULTS = {
   header:  { top: 14,  left: 15,  width: 110 },
-  address: { top: 56,  left: 115, width: 80  },
+  // Zone adresse compatible enveloppe à fenêtre (norme La Poste, fenêtre 100x45mm
+  // à 20mm du bord droit) : texte aligné à gauche, de 105 à 190mm, à partir de 50mm du haut.
+  address: { top: 50,  left: 105, width: 85  },
   date:    { top: 96,  left: 115, width: 80  },
   object:  { top: 110, left: 15,  width: 180 },
   content: { top: 124, left: 15,  width: 180 },
@@ -706,6 +709,13 @@ function loadLayout(){
   try{
     const raw = localStorage.getItem(LAYOUT_KEY);
     if(raw) stored = JSON.parse(raw);
+    // Migration unique : l'ancienne position de l'adresse (trop à droite) n'était
+    // pas visible dans la fenêtre de l'enveloppe -> on repart de la nouvelle valeur.
+    if(!localStorage.getItem(LAYOUT_KEY + '_addr_window_fix') && stored.address){
+      delete stored.address;
+      localStorage.setItem(LAYOUT_KEY, JSON.stringify(stored));
+    }
+    localStorage.setItem(LAYOUT_KEY + '_addr_window_fix', '1');
   }catch(e){}
   const merged = {};
   Object.keys(LAYOUT_DEFAULTS).forEach(key => {
